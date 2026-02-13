@@ -1,0 +1,21 @@
+Using the same anonymization algorithm implemented in the flutter app, i want to compare the effect of anonymization. I want you to create a python scripts that can apply anonymization on one original dataset with different anonymization setting. 
+
+
+so far, i have compared the data before and after anonymization. 
+However, since this only allows me to understand the effect of anonymization and it is not ideal for understanding the effect of anonymization with a different strength/level. 
+Therefore, i want to apply all combination of anonymization level and time window to one original data set. 
+
+
+The original dataset to be used: C:\Users\HayateSato\AndroidStudioProjects\Demonstrator\mcs-smart-data_c\.claude\my_prompts\anon_quality\data\k3\k3_5s_original.csv
+
+anonymization logic: follow the Logis that is currently implemented inside the flutter app, which was updated based on C:\Users\HayateSato\AndroidStudioProjects\Demonstrator\mcs-smart-data_c\.claude\my_prompts\anon_hierarchy\myLogic.txt.The scripts for implemented anonymization should be found in C:\Users\HayateSato\AndroidStudioProjects\Demonstrator\mcs-smart-data_c\lib\src\privacy (please be careful not to use the old logic/algorithm that is not as per in the myLogic.txt)
+
+For the combination of the anonymization, it should be a combination of k values and buffer/bucket time window. 
+The anonymization should be only applied on ecg value but i will need timestamp values as well so please build a data cleaning scripts that can extract timestamp and ecg value from the original data csv. 
+
+
+the flow of this new script should be: 
+fetch the original csv data --> extract the timestamp and ecg values --> create a loop of all anonymization combination (k value [2, 3, 5, 10, 15, 20] x time window [5s, 10s, 15s, 20s, 30s] --> apply each combination respectively and save the anonymized data (please include time analysis compoenent that can time the duration from anonymiuation is applied until anonymization is completed as well as time/records, and in the end i want to see the summary)
+
+can you create the py script in the same dir where this desctiption.txt is?
+

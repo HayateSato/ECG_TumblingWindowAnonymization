@@ -1,0 +1,632 @@
+[
+  {
+    "k_value": 2,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 61.32102012634277,
+    "records_per_ms": 63.46926375296949,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 57.60359764099121,
+    "records_per_ms": 67.56522438505507,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 63.82942199707031,
+    "records_per_ms": 60.97501556850441,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 64.06497955322266,
+    "records_per_ms": 60.75081935781592,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 65.51909446716309,
+    "records_per_ms": 59.40253038678054,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 66.35379791259766,
+    "records_per_ms": 58.6552710234704,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 66.28704071044922,
+    "records_per_ms": 58.71434232523343,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k2_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 57.470083236694336,
+    "records_per_ms": 67.72219180491771,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 64.92066383361816,
+    "records_per_ms": 59.95009555007951,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 62.56270408630371,
+    "records_per_ms": 62.209587274729714,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 64.22996520996094,
+    "records_per_ms": 60.59477048255383,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 69.15068626403809,
+    "records_per_ms": 56.28288322604891,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 70.25408744812012,
+    "records_per_ms": 55.39891188358384,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 70.51205635070801,
+    "records_per_ms": 55.196234536718634,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k3_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 60.640811920166016,
+    "records_per_ms": 64.18119871356342,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 67.90518760681152,
+    "records_per_ms": 57.31520870740656,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 68.60160827636719,
+    "records_per_ms": 56.73336380571079,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 68.25661659240723,
+    "records_per_ms": 57.020113130438126,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 75.5913257598877,
+    "records_per_ms": 51.487389073751075,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 75.18410682678223,
+    "records_per_ms": 51.766259709207375,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 75.12903213500977,
+    "records_per_ms": 51.804207899363405,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k5_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 62.93892860412598,
+    "records_per_ms": 61.83772247665587,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 69.3368911743164,
+    "records_per_ms": 56.131734983838804,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 74.84197616577148,
+    "records_per_ms": 52.00290264088433,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 81.40897750854492,
+    "records_per_ms": 47.80799512672278,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 94.69246864318848,
+    "records_per_ms": 41.10147359939975,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 93.8725471496582,
+    "records_per_ms": 41.460470799786656,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 94.04397010803223,
+    "records_per_ms": 41.38489682569863,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k10_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 62.537193298339844,
+    "records_per_ms": 62.23496442241708,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 66.38002395629883,
+    "records_per_ms": 58.63209694775482,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 78.59230041503906,
+    "records_per_ms": 49.521390510860336,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 81.68578147888184,
+    "records_per_ms": 47.645990887731124,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 103.61123085021973,
+    "records_per_ms": 37.56349546340464,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 103.80148887634277,
+    "records_per_ms": 37.49464523227103,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 103.1789779663086,
+    "records_per_ms": 37.72086210498101,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k15_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 68.35722923278809,
+    "records_per_ms": 56.93618719895644,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 68.2382583618164,
+    "records_per_ms": 57.0354533283021,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 74.24283027648926,
+    "records_per_ms": 52.4225704422329,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 77.7289867401123,
+    "records_per_ms": 50.071410463807325,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 102.46515274047852,
+    "records_per_ms": 37.983645131116646,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 103.99532318115234,
+    "records_per_ms": 37.424759892523404,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 102.62751579284668,
+    "records_per_ms": 37.92355266453092,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k20_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 65.5062198638916,
+    "records_per_ms": 59.41420536991407,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 68.6330795288086,
+    "records_per_ms": 56.7073490905554,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 81.09045028686523,
+    "records_per_ms": 47.995787250307245,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 80.88564872741699,
+    "records_per_ms": 48.117312047727545,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 99.48158264160156,
+    "records_per_ms": 39.12281948731714,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 104.61115837097168,
+    "records_per_ms": 37.2044441587981,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 30,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 99.75624084472656,
+    "records_per_ms": 39.01510288522208,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k30_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 62.28137016296387,
+    "records_per_ms": 62.490596944419984,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 69.3671703338623,
+    "records_per_ms": 56.107233166178034,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 75.47235488891602,
+    "records_per_ms": 51.56855123612401,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 79.6811580657959,
+    "records_per_ms": 48.8446716196848,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 109.09461975097656,
+    "records_per_ms": 35.67545318810427,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 102.9205322265625,
+    "records_per_ms": 37.815583691623424,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 50,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 102.78010368347168,
+    "records_per_ms": 37.86725115578845,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k50_50000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 65.86384773254395,
+    "records_per_ms": 59.09159780346277,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 68.21084022521973,
+    "records_per_ms": 57.05837938880869,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 76.64203643798828,
+    "records_per_ms": 50.78153166179307,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 92.13876724243164,
+    "records_per_ms": 42.24063460453659,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 104.66837882995605,
+    "records_per_ms": 37.1841051089836,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 40000,
+    "time_window_s": 40.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 108.66904258728027,
+    "records_per_ms": 35.81516784666656,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_40000ms_anonymized.csv"
+  },
+  {
+    "k_value": 100,
+    "time_window_ms": 50000,
+    "time_window_s": 50.0,
+    "num_partitions": 1,
+    "total_records": 3892,
+    "duration_ms": 109.36236381530762,
+    "records_per_ms": 35.58811152411494,
+    "output_file": "C:\\Users\\hayat\\Downloads\\oneData_comparison\\Anonymized_ECG_csv\\All_combinations_output\\k100_50000ms_anonymized.csv"
+  }
+]

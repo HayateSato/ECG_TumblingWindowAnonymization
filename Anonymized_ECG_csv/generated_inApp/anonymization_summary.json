@@ -1,0 +1,302 @@
+[
+  {
+    "k_value": 2,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 207.18908309936523,
+    "records_per_ms": 18.784773511128705,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k2_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 191.79630279541016,
+    "records_per_ms": 20.292361965661097,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k2_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 206.75230026245117,
+    "records_per_ms": 18.82445803533745,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k2_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 207.5331211090088,
+    "records_per_ms": 18.75363305482063,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k2_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 2,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 233.83307456970215,
+    "records_per_ms": 16.644351989820212,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k2_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 229.25686836242676,
+    "records_per_ms": 16.97659061558509,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k3_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 223.80423545837402,
+    "records_per_ms": 17.39019814360879,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k3_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 196.23851776123047,
+    "records_per_ms": 19.833007527785742,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k3_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 191.0989284515381,
+    "records_per_ms": 20.36641456619677,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k3_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 3,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 202.68654823303223,
+    "records_per_ms": 19.202063649163833,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k3_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 213.35291862487793,
+    "records_per_ms": 18.242075267050858,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k5_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 220.00861167907715,
+    "records_per_ms": 17.690216625143723,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k5_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 206.28786087036133,
+    "records_per_ms": 18.866839684986953,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k5_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 218.18280220031738,
+    "records_per_ms": 17.83825288130037,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k5_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 5,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 215.93523025512695,
+    "records_per_ms": 18.02392317085828,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k5_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 187.62922286987305,
+    "records_per_ms": 20.74303746756564,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k10_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 216.1865234375,
+    "records_per_ms": 18.002972332015812,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k10_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 250.9167194366455,
+    "records_per_ms": 15.511122609678067,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k10_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 285.4123115539551,
+    "records_per_ms": 13.63641245470326,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k10_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 10,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 475.01087188720703,
+    "records_per_ms": 8.193496676270115,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k10_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 251.95622444152832,
+    "records_per_ms": 15.447127804152421,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k15_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 238.81101608276367,
+    "records_per_ms": 16.297405638319326,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k15_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 240.03934860229492,
+    "records_per_ms": 16.214008339309373,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k15_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 250.24080276489258,
+    "records_per_ms": 15.553019159935442,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k15_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 15,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 431.964635848999,
+    "records_per_ms": 9.009996830760281,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k15_30000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 5000,
+    "time_window_s": 5.0,
+    "num_partitions": 7,
+    "total_records": 3892,
+    "duration_ms": 245.7599639892578,
+    "records_per_ms": 15.836590862172,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k20_5000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 10000,
+    "time_window_s": 10.0,
+    "num_partitions": 4,
+    "total_records": 3892,
+    "duration_ms": 261.96932792663574,
+    "records_per_ms": 14.856701090938214,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k20_10000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 15000,
+    "time_window_s": 15.0,
+    "num_partitions": 3,
+    "total_records": 3892,
+    "duration_ms": 256.05249404907227,
+    "records_per_ms": 15.200008164162233,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k20_15000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 20000,
+    "time_window_s": 20.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 260.78319549560547,
+    "records_per_ms": 14.924274520846513,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k20_20000ms_anonymized.csv"
+  },
+  {
+    "k_value": 20,
+    "time_window_ms": 30000,
+    "time_window_s": 30.0,
+    "num_partitions": 2,
+    "total_records": 3892,
+    "duration_ms": 340.59739112854004,
+    "records_per_ms": 11.426981243468115,
+    "output_file": "C:\\Users\\HayateSato\\AndroidStudioProjects\\Demonstrator\\mcs-smart-data_c\\.claude\\my_prompts\\anon_quality\\oneData_comparison\\results\\k20_30000ms_anonymized.csv"
+  }
+]
