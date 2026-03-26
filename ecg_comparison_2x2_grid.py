@@ -28,8 +28,9 @@ import matplotlib.pyplot as plt
 import os
 
 # Configuration
-DATA_DIR = r"C:\Users\hayat\Downloads\oneData_comparison\Anonymized_ECG_csv"
-OUTPUT_DIR = r"C:\Users\hayat\Downloads\oneData_comparison\ECG_Siginal_visualizations"
+ORIGINAL_DATA = r"Anonymized_ECG_csv\Original_dataset_for_ECG_Anon.csv"
+ANON_DATA_DIR = r"Anonymized_ECG_csv\All_combinations_output"
+OUTPUT_DIR = r"ECG_Signal_visualizations"
 
 # Which K-values and time windows to compare (rows x columns)
 K_VALUES = [2, 20]
@@ -40,7 +41,7 @@ TIME_FILTER_DURATION = 5  # seconds of data to display
 TIME_FILTER_POSITION = "middle"  # "start", "middle", or "end"
 
 # Export settings
-SAVE_FORMAT = "pdf"  # "png" or "pdf" or "svg"
+SAVE_FORMAT = "png"  # "png" or "pdf" or "svg"
 EXPORT_DPI = 600
 
 
@@ -48,7 +49,7 @@ def build_file_path(k_value, time_window_str):
     """Build CSV file path. time_window_str is e.g. '5s' or '30s'."""
     ms = int(time_window_str.replace("s", "")) * 1000
     filename = f"k{k_value}_{ms}ms_anonymized.csv"
-    return os.path.join(DATA_DIR, filename)
+    return os.path.join(ANON_DATA_DIR, filename)
 
 
 def load_anonymized_data(csv_path, filter_duration=None, filter_position="middle"):
@@ -68,8 +69,8 @@ def load_anonymized_data(csv_path, filter_duration=None, filter_position="middle
 
 def load_original_signal(filter_duration=None, filter_position="middle"):
     """Load the original ECG signal from the source CSV."""
-    path = os.path.join(DATA_DIR, "Original_dataset_for_ECG_Anon.csv")
-    data = pd.read_csv(path, usecols=['timestamp', 'ecg'])
+    # path = os.path.join(DATA_DIR, "Original_dataset_for_ECG_Anon.csv")
+    data = pd.read_csv(ORIGINAL_DATA, usecols=['timestamp', 'ecg'])
     data = data.dropna(subset=['ecg'])
     data = data[(data['ecg'] != 0) & (data['ecg'] >= -2500) & (data['ecg'] <= 2500)]
     data['timestamp_dt'] = data['timestamp'].apply(lambda x: datetime.fromtimestamp(x / 1000.0))
@@ -134,7 +135,7 @@ def main():
 
     fig, axes = plt.subplots(n_rows, n_cols, figsize=(10, 6), constrained_layout=True)
 
-    # fig.suptitle("Comparison of Data Quality Across Different Time Window",
+    # fig.suptitle("Comparison of Data Quality Across Different Time Windows",
     #              fontsize=13, fontweight='bold')
 
     for row_idx, k_val in enumerate(K_VALUES):
@@ -159,12 +160,12 @@ def main():
             if k_val == 20:
                 ax.plot(anonymized['relative_time'], anonymized['ecg'],
                     color='#ff7f0e', linewidth=0.8, label='Anonymized')
-                ax.set_title(f"Privacy Gurantee K={k_val}\n when anonymized with Time Window Size (T) ={tw}",
+                ax.set_title(f"Privacy Guarantee K={k_val}\n when anonymized with Time Window Size (T) ={tw}",
                             fontsize=10)
             else:
                 ax.plot(anonymized['relative_time'], anonymized['ecg'],
                         color="#0D2FEE", linewidth=0.8, label='Anonymized')
-                ax.set_title(f"Privacy Gurantee K={k_val}\n when anonymized with Time Window Size (T) ={tw}",
+                ax.set_title(f"Privacy Guarantee K={k_val}\n when anonymized with Time Window Size (T) ={tw}",
                         fontsize=10)
 
             ax.set_xlabel("Time (seconds)", fontsize=9)
